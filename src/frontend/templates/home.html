@@ -77,4 +77,20 @@
   {{ template "footer" . }}
 </div>
 
+<!-- Chatbot Button and Modal -->
+<button id="open-chatbot-btn" style="position:fixed;bottom:32px;right:32px;z-index:1000;background:#007bff;color:white;border:none;border-radius:50%;width:60px;height:60px;box-shadow:0 2px 8px rgba(0,0,0,0.2);font-size:32px;">💬</button>
+<div id="chatbot-modal" class="chat-modal" style="display:none;position:fixed;bottom:100px;right:32px;z-index:1001;width:350px;max-width:90vw;height:500px;box-shadow:0 2px 16px rgba(0,0,0,0.3);background:#EEE;border-radius:16px;flex-direction:column;">
+  <div style="display:flex;align-items:center;justify-content:space-between;padding:8px 16px;background:#007bff;color:white;border-top-left-radius:16px;border-top-right-radius:16px;">
+    <span>Chatbot</span>
+    <button id="close-chatbot-btn" style="background:none;border:none;color:white;font-size:20px;">&times;</button>
+  </div>
+  <div id="chatbot-messages" class="bot-messages" style="flex:1;overflow:auto;padding:8px;"></div>
+  <div class="bot-input" style="display:flex;align-items:center;padding:8px;">
+    <input id="chatbot-input" class="bot-input-text" type="text" placeholder="Type your message..." style="flex:1;margin-right:8px;" />
+    <button id="chatbot-send-btn" class="bot-input-button">Send</button>
+  </div>
+</div>
+
+<script src="/static/js/chatbot.js"></script>
+
 {{ end }}

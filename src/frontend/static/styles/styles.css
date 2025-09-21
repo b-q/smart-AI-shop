@@ -675,3 +675,67 @@ the rules below could be extracted.
   width: 10px;
   height: 5px;
 }
+
+/* Chatbot Floating Button and Modal (Global Design) */
+#open-chatbot-btn {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
+  z-index: 1040;
+  width: 60px;
+  height: 60px;
+  font-size: 32px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  background: #CE0631;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+#open-chatbot-btn:hover {
+  background: #7b031d;
+}
+
+#chatbotModal .modal-content {
+  border-radius: 18px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.3);
+  border: none;
+}
+#chatbotModal .modal-header {
+  background: #CE0631;
+  color: white;
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+}
+#chatbotModal .modal-footer {
+  border-bottom-left-radius: 18px;
+  border-bottom-right-radius: 18px;
+  background: #f9f9f9;
+}
+#chatbotModal .modal-body {
+  min-height: 120px;
+  max-height: 300px;
+  overflow-y: auto;
+  background: #fff;
+}
+#chatbotModal .user-message {
+  background: #CE0631;
+  color: white;
+  border-radius: 12px;
+  margin: 8px 0 8px auto;
+  padding: 8px 14px;
+  max-width: 80%;
+  text-align: right;
+}
+#chatbotModal .bot-message {
+  background: #f1e6ea;
+  color: #111;
+  border-radius: 12px;
+  margin: 8px auto 8px 0;
+  padding: 8px 14px;
+  max-width: 80%;
+  text-align: left;
+}
